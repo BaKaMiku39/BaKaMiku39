@@ -21,7 +21,7 @@
 ```yaml
 name    : BaKaMiku
 school  : HZCU（浙大城市学院）· 计算机专业在读
-focus   : 系统内核 / 逆向工程 / Web 全栈
+focus   : 逆向工程
 now     : 啃 C++ · 玩 Agent · 备战竞赛
 hobby   : 转生异世界 · 把想法变成能点开的东西
 motto   : 遇到困难，睡！大！觉！（得意
@@ -64,7 +64,7 @@ motto   : 遇到困难，睡！大！觉！（得意
 
 #### 🌱 [hzcu-student-handbook](https://github.com/hzcu-pc/hzcu-student-handbook)
 
-HZCU 学生宝典，MkDocs + Material 静态站。我负责「轻首页」导航页。
+HZCU 学生宝典，MkDocs + Material 静态站。
 
 <img src="https://img.shields.io/badge/MkDocs-E8578E?style=flat-square&logo=materialformkdocs&logoColor=white" /> <img src="https://img.shields.io/badge/GitHub%20Pages-E8578E?style=flat-square&logo=github&logoColor=white" />
 
@@ -112,6 +112,7 @@ HZCU 学生宝典，MkDocs + Material 静态站。我负责「轻首页」导航
 - [ ] 学英语（现在看不懂英文文档 qwp）
 - [ ] 洛谷狂刷
 - [ ] 参加一次编程竞赛
+- [ ] 一万个待办（已经累趴下了）
 
 <details>
 <summary><sub>🎋 支线任务</sub></summary>
@@ -120,7 +121,6 @@ HZCU 学生宝典，MkDocs + Material 静态站。我负责「轻首页」导航
 
 - 接触自媒体
 - 去看富士山
-- 一万个待办（已经累趴下了）
 - 上天 🌌
 
 </details>
