@@ -114,7 +114,7 @@ HZCU 学生宝典，MkDocs + Material 静态站。我负责「轻首页」导航
 - [ ] 参加一次编程竞赛
 
 <details>
-<summary><sub>🎋 还有些说不上是不是认真的愿望</sub></summary>
+<summary><sub>🎋 支线任务</sub></summary>
 
 <br/>
 
